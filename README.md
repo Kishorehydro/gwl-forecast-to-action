@@ -77,7 +77,7 @@ The forecasts for France, the United Kingdom, Belgium, Australia and the Netherl
 
 ## And 2050?
 
-That is a different question, and I trust the answer less. With pumping held at its recent level, four climate models put India's pre-monsoon water level around 2050 about 0.2 m deeper under SSP1-2.6 and 1.1 to 1.4 m deeper under the three higher pathways. I could check the response to climate only ten years ahead. Beyond that it is extrapolation.
+That is a different question, and I trust the answer less. <!-- auto:ssp -->With pumping held at its recent level, five climate models put India's pre-monsoon water level around 2050 on average 0.3 m deeper under SSP1-2.6 (from 0.2 m shallower to 0.6 m deeper) and 1.0 to 1.3 m deeper under the three higher pathways. The models disagree too much to rank those three.<!-- /auto --> I could check the response to climate only ten years ahead. Beyond that it is extrapolation.
 
 ## Please read this before you use the map
 
