@@ -5,6 +5,8 @@ authors:
   - family-names: Garai
     given-names: Nabakishor
     affiliation: "Department of Civil Engineering, Indian Institute of Technology Roorkee"
+type: dataset
+license: CC-BY-4.0
 date-released: 2026-12-31
 url: "https://kishorehydro.github.io/gwl-forecast-to-action/"
 repository-code: "https://github.com/Kishorehydro/gwl-forecast-to-action"

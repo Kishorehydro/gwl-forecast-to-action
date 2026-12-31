@@ -83,7 +83,11 @@ If you use the same source, one warning: many Indian values for May and August 2
 
 ## Credit where it is due
 
-None of this exists without the people who walk to these wells and lower a tape. Their readings come from the Central Ground Water Board and the national agencies of other countries, through [IGRAC's Global Groundwater Monitoring Network](https://doi.org/10.58154/6Z0Y-DA34) (CC BY 4.0). River basins: India-WRIS. Climate: ERA5 and CMIP6. Pumping: WaterGAP. India's outline is from the shapefile I use in my own work; other borders are from Natural Earth and are for orientation only.
+None of this exists without the people who walk to these wells and lower a tape. Their readings come from the Central Ground Water Board and the national agencies of other countries, through [IGRAC's Global Groundwater Monitoring Network](https://doi.org/10.58154/6Z0Y-DA34). India's are CC BY 4.0; a few other agencies have different terms. River basins: India-WRIS. Climate: ERA5 and CMIP6. Pumping: WaterGAP. India's outline comes from a shapefile whose original source I have not been able to confirm. Other borders are from Natural Earth. All borders are for orientation only.
+
+## Using this work
+
+The web page code is under the [MIT licence](LICENSE). My text, figures and forecasts are under [CC BY 4.0](LICENSE-CC-BY-4.0.txt): use them for anything, but say where they came from. The world forecasts and the map boundaries are not covered. [SOURCES.md](SOURCES.md) lists every agency and its terms.
 
 ---
 
