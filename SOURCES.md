@@ -16,7 +16,7 @@ Please credit: Nabakishor Garai, *GWL forecast to action*, https://github.com/Ki
 | Part | Where it is | Terms |
 |---|---|---|
 | World forecasts and their input readings | `data/world.js` | The terms of each national or state agency, listed below. I do not add a licence of my own to this file. |
-| Outline of India | `data/meta.js`, and drawn in `docs/figures/four-seasons.gif` | I have not been able to confirm the original source or licence of this shapefile. Please do not reuse the outline from here. |
+| Outline of India | `data/meta.js`, and drawn in `docs/figures/wells-to-watch.webp` | I have not been able to confirm the original source or licence of this shapefile. Please do not reuse the outline from here. |
 | River basin and sub-basin boundaries | `data/L_basin.js`, `data/L_subbasin.js` | India-WRIS. I have not confirmed their terms for reuse. |
 | Other country borders | `data/world.js` | Natural Earth, public domain. |
 

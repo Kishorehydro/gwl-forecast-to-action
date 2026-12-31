@@ -12,7 +12,13 @@ So would the next pre-monsoon reading be the deepest ever? My answer was a 56% c
 
 ## Then ask 10,942 wells
 
-<p align="center"><img src="docs/figures/four-seasons.gif" alt="Map of Indian districts stepping through January, March to May, August and November 2026; brighter dots mean a higher chance of record lows" width="640"></p>
+<a href="https://kishorehydro.github.io/gwl-forecast-to-action/#watch"><img src="docs/figures/wells-to-watch.webp" alt="Glowing map of India stepping through January, March to May, August and November 2026. Every dot is a well, brighter where a record low is more likely. Each season names the well with the highest chance: Sithal 89%, Kothaguru 95%, Bhojowali 90% and Kothaguru again 71%, with its history and forecast." width="100%"></a>
+
+Every dot is a monitoring well, and the brighter it burns, the more likely a record low. Each season stops at the well with the highest chance.
+
+For March to May that is Kothaguru, in Bathinda district, Punjab. Before the monsoon of 2012 its water stood at 19.0 m, and by 2023 at 30.5 m, its deepest for that season. In November 2025 it was already at 34.4 m. I gave it a 95% chance.
+
+That is a strong claim, so I checked how such claims did before. In past tests, wells given more than a 90% chance reached a record low 95% of the time (247 forecasts). Click the map to see the top eight wells of each season with their full history.
 
 I ask each well the same three things: how deep are you now, how much do you usually drop by the target season, and how are your neighbours doing? Four methods learn from the wells' own past, and their answers are combined.
 
