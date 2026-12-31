@@ -16,6 +16,7 @@ Please credit: Nabakishor Garai, *GWL forecast to action*, https://github.com/Ki
 | Part | Where it is | Terms |
 |---|---|---|
 | World forecasts and their input readings | `data/world.js` | The terms of each national or state agency, listed below. I do not add a licence of my own to this file. |
+| Readings of Indian wells | `data/h/`, and in `data/meta.js` | Central Ground Water Board through IGRAC, CC BY 4.0. Rounded to 0.1 m; the filled values of May and August 2025 are left out. |
 | Outline of India | `data/meta.js`, and drawn in `docs/figures/wells-to-watch.webp` | I have not been able to confirm the original source or licence of this shapefile. Please do not reuse the outline from here. |
 | River basin and sub-basin boundaries | `data/L_basin.js`, `data/L_subbasin.js` | India-WRIS. I have not confirmed their terms for reuse. |
 | Other country borders | `data/world.js` | Natural Earth, public domain. |
