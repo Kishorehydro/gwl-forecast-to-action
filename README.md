@@ -42,7 +42,7 @@ I went back to every season since 2012, hid what came later, and forecast it aga
 <img src="docs/figures/hundred-wells.svg" alt="Of a hundred wells, this many hit a record low, by level of their district: 38.5 in very high; 16.4 in high; 10.1 in raised; 4.5 in lower" width="100%">
 <!-- /auto -->
 
-Here is how the forecasts did, and how much of the error of a simple rule (today's level plus the usual change) they removed:
+Here is how the forecasts did, and how much of the error of a simple rule (today's level plus the usual change) they removed, measured with the Brier score:
 
 <!-- auto:table -->
 | From November 2025, looking ahead to | Riskiest tenth of wells: hit a record low | All other wells | Error removed |
