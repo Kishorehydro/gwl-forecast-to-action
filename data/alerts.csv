@@ -1,133 +1,226 @@
-﻿area,wells,chance_record_low,chance_unusually_low,wells_above_20_percent,usual_depth_m,forecast_depth_m,deeper_than_usual_m,level,layer,season,target,before
-Indus (Up to border),834,0.154,0.337,163,9.348,9.059,-0.032,high,basin,March to May 2026,8105,high
-Jhunjhunu,7,0.416,0.917,4,51.17,62.621,11.014,very high,district,January 2026,8104,very high
-Panipat,10,0.358,0.585,5,8.05,8.232,2.91,very high,district,January 2026,8104,very high
-Karnal,10,0.348,0.557,4,20.053,25.484,3.06,very high,district,January 2026,8104,very high
-Purnia,16,0.343,0.638,11,3.772,4.222,0.589,very high,district,January 2026,8104,very high
-Sikar,28,0.322,0.724,16,44.075,46.02,3.192,very high,district,January 2026,8104,very high
-Kaithal,7,0.315,0.708,3,13.425,15.646,2.275,very high,district,January 2026,8104,very high
-Kotputli-Behror,12,0.313,0.71,6,49.45,57.869,7.484,very high,district,January 2026,8104,very high
-Kurukshetra,8,0.3,0.601,4,26.785,39.207,10.715,very high,district,January 2026,8104,very high
-Ri Bhoi,6,0.25,0.493,3,3.35,3.254,0.243,high,district,January 2026,8104,high
-Jind,14,0.246,0.454,5,14.958,18.515,1.067,high,district,January 2026,8104,high
-Khairthal-Tijara,8,0.244,0.766,5,22.917,35.262,13.109,high,district,January 2026,8104,high
-Katihar,14,0.234,0.576,5,3.848,4.642,0.665,high,district,January 2026,8104,high
-Sirsa,22,0.225,0.382,6,11.93,12.178,0.011,high,district,January 2026,8104,high
-Charki Dadri,5,0.224,0.353,3,2.85,3.653,0.162,high,district,January 2026,8104,high
-Meerut,5,0.205,0.436,2,9.21,10.771,3.14,high,district,January 2026,8104,high
-Muzaffarnagar,8,0.202,0.409,2,9.622,11.038,0.35,high,district,January 2026,8104,high
-Bara Banki,21,0.201,0.49,6,3.29,4.173,1.06,high,district,January 2026,8104,high
-Kaushambi,5,0.191,0.544,2,11.52,13.763,1.999,high,district,January 2026,8104,high
-Araria,6,0.19,0.478,2,3.082,3.604,0.36,high,district,January 2026,8104,high
-Bikaner,30,0.183,0.348,7,26.875,25.365,0.033,high,district,January 2026,8104,high
-Sonipat,14,0.178,0.265,4,5.155,4.644,-0.367,high,district,January 2026,8104,high
-Uttar Dinajpur,5,0.173,0.429,1,2.605,2.926,0.036,high,district,January 2026,8104,high
-Nagaur,6,0.168,0.402,1,39.1,40.487,-0.559,high,district,January 2026,8104,high
-South,5,0.161,0.206,1,49.065,37.37,-9.537,high,district,January 2026,8104,high
-Mansa,6,0.55,0.674,4,8.445,14.11,4.397,very high,district,March to May 2026,8105,very high
-Kotputli-Behror,10,0.49,0.826,8,46.488,58.909,12.246,very high,district,March to May 2026,8105,very high
-Bathinda,19,0.469,0.72,11,12.83,16.428,4.112,very high,district,March to May 2026,8105,very high
-Jhunjhunu,7,0.423,0.895,4,50.615,63.403,11.121,very high,district,March to May 2026,8105,very high
-Patiala,11,0.385,0.644,7,28.3,31.937,4.062,very high,district,March to May 2026,8105,very high
-Sikar,28,0.367,0.719,15,44.3,47.056,3.948,very high,district,March to May 2026,8105,very high
-Kurukshetra,8,0.351,0.692,5,30.905,40.092,9.278,very high,district,March to May 2026,8105,very high
-Faridkot,13,0.346,0.569,8,7.36,11.244,2.468,very high,district,March to May 2026,8105,very high
-Ludhiana,9,0.336,0.653,5,12.5,12.724,2.084,very high,district,March to May 2026,8105,very high
-Fatehgarh Sahib,7,0.314,0.539,4,17.13,20.92,1.705,very high,district,March to May 2026,8105,very high
-Panipat,10,0.314,0.617,5,8.47,8.946,2.776,very high,district,March to May 2026,8105,very high
-Karnal,14,0.292,0.553,5,21.665,27.543,2.825,very high,district,March to May 2026,8105,very high
-Charki Dadri,5,0.281,0.376,3,2.86,4.397,0.557,very high,district,March to May 2026,8105,very high
-Araria,5,0.25,0.529,3,3.95,4.357,0.407,very high,district,March to May 2026,8105,very high
-Jind,14,0.249,0.46,6,14.89,17.73,0.909,high,district,March to May 2026,8105,high
-Kaithal,8,0.249,0.687,3,14.8,16.842,2.467,high,district,March to May 2026,8105,high
-Khairthal-Tijara,8,0.235,0.764,2,23.98,35.701,12.716,high,district,March to May 2026,8105,high
-Jalandhar,9,0.226,0.385,3,16.54,19.007,0.158,high,district,March to May 2026,8105,high
-Purnia,10,0.221,0.574,6,4.198,4.994,0.498,high,district,March to May 2026,8105,high
-Nagaur,6,0.214,0.378,2,38.815,41.466,0.111,high,district,March to May 2026,8105,high
-Sirsa,24,0.208,0.433,7,10.32,11.078,0.135,high,district,March to May 2026,8105,high
-Kupwara,9,0.187,0.366,2,2.415,2.339,0.399,high,district,March to May 2026,8105,high
-Fatehabad,5,0.183,0.303,1,3.86,4.039,-0.415,high,district,March to May 2026,8105,high
-Tarn Taran,7,0.18,0.4,2,17.79,18.436,1.056,high,district,March to May 2026,8105,high
-Meerut,5,0.169,0.464,1,9.47,11.076,3.888,high,district,March to May 2026,8105,high
-Muzaffarnagar,7,0.168,0.378,2,13.44,13.85,0.41,high,district,March to May 2026,8105,high
-Bara Banki,17,0.164,0.469,4,5.225,6.791,0.452,high,district,March to May 2026,8105,high
-Ambedkar Nagar,6,0.164,0.464,2,5.395,6.144,0.788,high,district,March to May 2026,8105,high
-North Tripura,13,0.163,0.265,5,2.81,3.197,-0.063,high,district,March to May 2026,8105,high
-Kheri,7,0.16,0.467,2,4.0,3.928,0.157,high,district,March to May 2026,8105,high
-Jaisalmer,43,0.159,0.327,8,35.395,31.355,-0.242,high,district,March to May 2026,8105,high
-Didwana-Kuchaman,8,0.157,0.265,2,26.635,21.69,-2.287,high,district,March to May 2026,8105,high
-Kaushambi,5,0.157,0.547,2,12.46,14.697,1.964,high,district,March to May 2026,8105,high
-Barmer,28,0.153,0.425,5,29.538,30.387,0.182,high,district,March to May 2026,8105,high
-Kaithal,6,0.463,0.679,5,11.128,13.845,2.361,very high,district,August 2026,8106,very high
-Mansa,6,0.448,0.631,4,8.865,15.244,4.78,very high,district,August 2026,8106,very high
-Bathinda,18,0.382,0.627,8,13.46,17.651,3.681,very high,district,August 2026,8106,very high
-Patiala,10,0.378,0.527,6,28.62,32.56,3.481,very high,district,August 2026,8106,very high
-Ludhiana,9,0.371,0.549,6,12.815,13.842,2.296,very high,district,August 2026,8106,very high
-Panipat,8,0.366,0.638,4,4.797,7.115,2.394,very high,district,August 2026,8106,very high
-Tarn Taran,7,0.313,0.426,3,20.63,20.366,2.043,very high,district,August 2026,8106,very high
-Faridkot,12,0.313,0.564,7,8.602,12.165,2.917,very high,district,August 2026,8106,very high
-Kurukshetra,6,0.303,0.488,4,29.548,43.148,11.336,very high,district,August 2026,8106,very high
-Fatehgarh Sahib,7,0.3,0.484,4,18.605,22.093,2.572,very high,district,August 2026,8106,very high
-Karnal,8,0.295,0.452,3,19.782,27.179,3.763,very high,district,August 2026,8106,very high
-Bara Banki,13,0.271,0.532,5,2.0,4.294,1.114,very high,district,August 2026,8106,very high
-Charki Dadri,5,0.251,0.402,3,2.51,3.866,0.494,very high,district,August 2026,8106,very high
-Jaipur,5,0.246,0.464,2,23.025,33.762,10.737,high,district,August 2026,8106,high
-Kupwara,8,0.227,0.353,4,3.91,4.048,0.238,high,district,August 2026,8106,high
-Jind,11,0.224,0.368,4,12.13,18.982,0.26,high,district,August 2026,8106,high
-Kapurthala,5,0.216,0.344,1,20.43,24.233,0.503,high,district,August 2026,8106,high
-Purnia,16,0.214,0.421,8,2.76,2.982,0.27,high,district,August 2026,8106,high
-Jalandhar,9,0.204,0.434,3,16.85,20.188,3.001,high,district,August 2026,8106,high
-Sirsa,22,0.202,0.375,7,9.835,10.218,0.137,high,district,August 2026,8106,high
-Goalpara,10,0.179,0.35,3,1.885,1.864,-0.024,high,district,August 2026,8106,high
-Barmer,20,0.172,0.305,5,19.538,20.792,0.184,high,district,August 2026,8106,high
-West Garo Hills,11,0.166,0.338,4,2.46,2.34,-0.02,high,district,August 2026,8106,high
-Basti,5,0.163,0.343,2,2.705,2.624,0.181,high,district,August 2026,8106,high
-Jaunpur,14,0.162,0.443,3,2.602,3.558,0.863,high,district,August 2026,8106,high
-Varanasi,5,0.157,0.306,2,6.125,6.636,0.115,high,district,August 2026,8106,high
-Paschim Medinipur,6,0.156,0.309,2,1.668,1.698,-0.555,high,district,August 2026,8106,high
-Unnao,13,0.155,0.357,3,1.21,1.456,0.214,high,district,August 2026,8106,high
-Paschim Bardhaman,13,0.15,0.344,4,1.44,1.288,0.056,high,district,August 2026,8106,high
-Jhunjhunu,7,0.371,0.785,5,52.12,62.447,10.327,very high,district,November 2026,8107,very high
-Mansa,6,0.347,0.589,3,8.82,14.325,4.641,very high,district,November 2026,8107,very high
-Kotputli-Behror,12,0.343,0.641,10,49.23,57.952,9.267,very high,district,November 2026,8107,very high
-Kaithal,10,0.338,0.612,7,15.665,17.352,2.112,very high,district,November 2026,8107,very high
-Bathinda,19,0.33,0.606,12,12.94,16.497,4.132,very high,district,November 2026,8107,very high
-Khairthal-Tijara,8,0.327,0.663,6,25.502,35.124,12.036,very high,district,November 2026,8107,very high
-Sikar,28,0.293,0.637,17,45.07,46.226,4.029,very high,district,November 2026,8107,very high
-Karnal,16,0.283,0.51,10,23.632,28.701,1.966,very high,district,November 2026,8107,very high
-Patiala,11,0.278,0.551,7,30.14,31.707,5.139,very high,district,November 2026,8107,very high
-Kurukshetra,8,0.275,0.555,6,32.272,40.485,8.319,very high,district,November 2026,8107,very high
-Ludhiana,8,0.269,0.548,4,13.435,13.606,2.106,very high,district,November 2026,8107,very high
-Faridkot,12,0.267,0.523,7,8.555,10.996,1.447,very high,district,November 2026,8107,very high
-Muzaffarnagar,8,0.24,0.455,5,9.665,11.898,0.211,high,district,November 2026,8107,high
-Fatehgarh Sahib,7,0.237,0.456,4,19.65,21.351,1.675,high,district,November 2026,8107,high
-Jind,15,0.226,0.451,8,18.4,19.339,2.222,high,district,November 2026,8107,high
-Panipat,11,0.214,0.516,3,11.155,9.764,1.65,high,district,November 2026,8107,high
-Tarn Taran,7,0.206,0.404,3,18.5,19.234,0.916,high,district,November 2026,8107,high
-Amroha,5,0.205,0.356,1,13.81,13.312,0.192,high,district,November 2026,8107,high
-Hanumangarh,29,0.199,0.398,12,15.88,15.603,0.023,high,district,November 2026,8107,high
-Sirsa,24,0.193,0.387,10,10.53,11.06,-0.066,high,district,November 2026,8107,high
-Purnia,16,0.189,0.424,10,3.228,3.5,0.44,high,district,November 2026,8107,high
-Meerut,5,0.188,0.454,3,9.12,10.286,2.4,high,district,November 2026,8107,high
-Bahraich,11,0.175,0.358,6,2.115,2.104,0.058,high,district,November 2026,8107,high
-Kupwara,8,0.167,0.327,3,3.615,3.638,0.022,high,district,November 2026,8107,high
-Bikaner,31,0.16,0.33,8,28.58,25.539,-0.021,high,district,November 2026,8107,high
-Chirang,5,0.158,0.314,2,2.895,2.915,-0.038,high,district,November 2026,8107,high
-Ri Bhoi,6,0.153,0.357,2,2.505,2.386,0.146,high,district,November 2026,8107,high
-Kheri,7,0.15,0.438,2,2.7,2.855,0.228,high,district,November 2026,8107,high
-Churu (Indus (Up to border)),85,0.176,0.388,22,33.58,33.822,-0.137,high,subbasin,January 2026,8104,high
-Chautang and others (Indus (Up to border)),100,0.153,0.314,22,11.538,9.289,-0.216,high,subbasin,January 2026,8104,high
-Sutlaj Lower (Indus (Up to border)),165,0.221,0.388,45,10.8,10.877,0.074,high,subbasin,March to May 2026,8105,high
-Churu (Indus (Up to border)),85,0.197,0.424,24,33.845,34.993,0.413,high,subbasin,March to May 2026,8105,high
-Chautang and others (Indus (Up to border)),104,0.17,0.347,23,12.542,10.546,-0.19,high,subbasin,March to May 2026,8105,high
-Ghaghar and others (Indus (Up to border)),174,0.169,0.391,42,15.31,15.266,0.02,high,subbasin,March to May 2026,8105,high
-Barmer (Indus (Up to border)),20,0.156,0.272,4,43.415,39.586,-0.303,high,subbasin,March to May 2026,8105,high
-Sutlaj Lower (Indus (Up to border)),139,0.23,0.394,41,9.625,9.781,0.194,high,subbasin,August 2026,8106,high
-Ghaghar and others (Indus (Up to border)),86,0.196,0.347,27,10.155,10.052,-0.044,high,subbasin,August 2026,8106,high
-Jhelum (Indus (Up to border)),17,0.173,0.324,5,3.31,3.17,0.071,high,subbasin,August 2026,8106,high
-Chautang and others (Indus (Up to border)),74,0.155,0.277,17,7.935,6.067,-0.648,high,subbasin,August 2026,8106,high
-Sutlaj Lower (Indus (Up to border)),167,0.173,0.362,44,10.62,10.418,-0.06,high,subbasin,November 2026,8107,high
-Ghaghar and others (Indus (Up to border)),179,0.169,0.366,58,15.1,15.561,-0.004,high,subbasin,November 2026,8107,high
-Churu (Indus (Up to border)),91,0.161,0.36,28,33.11,32.685,-0.056,high,subbasin,November 2026,8107,high
-Chautang and others (Indus (Up to border)),107,0.159,0.356,31,11.77,10.425,-0.029,high,subbasin,November 2026,8107,high
-Jhelum (Indus (Up to border)),17,0.151,0.334,5,3.51,3.586,0.084,high,subbasin,November 2026,8107,high
+﻿area,wells,chance_record_low,chance_unusually_low,wells_above_20_percent,usual_depth_m,forecast_depth_m,deeper_than_usual_m,level,rests_on_few_wells,layer,season,target,before
+Indus (Up to border),374,0.2,0.396,111,16.82,17.258,0.14,high,0,basin,January 2027,8108,high
+Indus (Up to border),834,0.195,0.384,228,9.348,9.48,0.192,high,0,basin,March to May 2027,8109,high
+Indus (Up to border),607,0.168,0.341,134,4.84,4.477,0.132,high,0,basin,August 2027,8110,high
+Indus (Up to border),858,0.186,0.37,236,8.542,8.466,0.075,high,0,basin,November 2027,8111,high
+Jhunjhunu,7,0.546,0.905,7,51.17,63.324,11.152,very high,1,district,January 2027,8108,very high
+Kotputli-Behror,12,0.526,0.782,11,49.45,59.772,9.075,very high,0,district,January 2027,8108,very high
+Sikar,28,0.461,0.786,20,44.075,46.807,4.597,very high,0,district,January 2027,8108,very high
+Kurukshetra,8,0.402,0.672,6,26.785,40.436,12.182,very high,1,district,January 2027,8108,very high
+Kaithal,7,0.389,0.678,5,13.425,16.788,3.167,very high,1,district,January 2027,8108,very high
+Khairthal-Tijara,8,0.386,0.803,5,22.917,36.2,13.022,very high,1,district,January 2027,8108,very high
+Karnal,10,0.343,0.516,5,20.053,25.093,2.318,very high,0,district,January 2027,8108,very high
+Sirsa,22,0.33,0.483,10,11.93,13.494,0.747,very high,0,district,January 2027,8108,very high
+Ri Bhoi,6,0.322,0.555,4,3.35,3.448,0.31,very high,1,district,January 2027,8108,very high
+Purnia,16,0.316,0.612,12,3.772,4.165,0.618,very high,0,district,January 2027,8108,very high
+Jind,14,0.313,0.47,7,14.958,18.774,0.869,very high,0,district,January 2027,8108,very high
+Panipat,10,0.311,0.519,6,8.05,7.47,1.324,very high,0,district,January 2027,8108,very high
+Charki Dadri,5,0.306,0.406,3,2.85,4.235,1.325,very high,1,district,January 2027,8108,very high
+Vijayapura,26,0.278,0.542,20,4.877,5.744,0.899,very high,0,district,January 2027,8108,very high
+Dimapur,11,0.263,0.473,7,5.815,7.49,0.758,very high,1,district,January 2027,8108,very high
+Bagalkote,10,0.24,0.443,6,4.665,5.07,0.412,high,0,district,January 2027,8108,very high
+Hyderabad,15,0.238,0.477,8,5.6,8.115,1.831,high,0,district,January 2027,8108,high
+Udupi,15,0.238,0.568,10,7.42,8.968,1.015,high,0,district,January 2027,8108,high
+Kalaburagi,28,0.237,0.458,13,5.225,5.832,1.014,high,0,district,January 2027,8108,high
+Dharashiv,27,0.234,0.524,15,5.805,8.224,2.324,high,0,district,January 2027,8108,high
+Katihar,14,0.232,0.559,8,3.848,4.531,0.86,high,0,district,January 2027,8108,high
+Araria,6,0.231,0.546,3,3.082,3.572,0.524,high,1,district,January 2027,8108,high
+Lakhimpur,14,0.229,0.409,10,2.325,2.37,0.167,high,0,district,January 2027,8108,very high
+Dhemaji,10,0.223,0.435,5,2.075,2.068,0.095,high,0,district,January 2027,8108,high
+Meerut,5,0.219,0.438,3,9.21,10.551,2.935,high,1,district,January 2027,8108,high
+Hanumangarh,28,0.218,0.479,10,17.162,16.398,0.529,high,0,district,January 2027,8108,high
+Raichur,12,0.218,0.394,7,4.42,4.29,0.208,high,0,district,January 2027,8108,high
+Nagaur,6,0.217,0.479,1,39.1,42.366,0.611,high,1,district,January 2027,8108,high
+Bikaner,30,0.217,0.388,9,26.875,25.644,0.146,high,0,district,January 2027,8108,high
+Biswanath,6,0.212,0.409,4,2.255,2.405,0.087,high,1,district,January 2027,8108,high
+Jalna,45,0.202,0.477,20,6.01,8.877,2.412,high,0,district,January 2027,8108,high
+East Khasi Hills,5,0.197,0.435,2,1.915,2.064,0.274,high,1,district,January 2027,8108,high
+Golaghat,6,0.197,0.501,3,4.562,5.256,0.694,high,1,district,January 2027,8108,high
+Mysuru,13,0.194,0.419,5,5.33,4.972,0.112,high,0,district,January 2027,8108,high
+Marigaon,6,0.194,0.468,3,3.102,3.849,0.365,high,1,district,January 2027,8108,high
+Nandyal,17,0.193,0.452,5,3.27,3.985,0.57,high,0,district,January 2027,8108,high
+Yadgir,10,0.187,0.393,2,4.032,4.354,0.507,high,1,district,January 2027,8108,high
+Kishanganj,6,0.186,0.509,4,3.235,3.712,0.379,high,1,district,January 2027,8108,high
+Alappuzha,27,0.184,0.413,14,1.67,1.803,0.081,high,0,district,January 2027,8108,high
+Sanchore,10,0.179,0.384,3,38.388,44.621,1.334,high,1,district,January 2027,8108,high
+Suryapet,14,0.176,0.379,5,3.19,4.441,0.851,high,0,district,January 2027,8108,high
+Dadra And Nagar Haveli,11,0.175,0.454,4,3.73,4.263,0.521,high,0,district,January 2027,8108,high
+Adilabad,15,0.172,0.475,6,4.82,5.359,0.887,high,1,district,January 2027,8108,high
+Mumbai Suburban,15,0.171,0.35,5,2.975,3.164,0.221,high,0,district,January 2027,8108,high
+Chhatrapati Sambhajinagar,35,0.17,0.468,12,7.0,9.74,2.609,high,0,district,January 2027,8108,high
+Ujjain,35,0.168,0.379,14,7.81,8.709,0.604,high,0,district,January 2027,8108,high
+Fatehabad,5,0.168,0.346,1,3.475,4.249,0.164,high,1,district,January 2027,8108,high
+Chirang,5,0.168,0.488,2,3.14,3.605,0.35,high,1,district,January 2027,8108,high
+Nirmal,14,0.167,0.391,5,5.088,7.034,1.08,high,1,district,January 2027,8108,raised
+Muzaffarnagar,8,0.167,0.362,2,9.622,10.788,0.2,high,1,district,January 2027,8108,high
+Amravati,82,0.165,0.416,27,6.055,6.726,0.95,high,0,district,January 2027,8108,high
+Goalpara,10,0.165,0.426,3,2.72,3.226,0.295,high,0,district,January 2027,8108,high
+Darbhanga,9,0.165,0.433,3,3.14,3.767,0.743,high,1,district,January 2027,8108,high
+Uttara Kannada,27,0.162,0.387,8,6.28,6.69,0.15,high,0,district,January 2027,8108,high
+Kodagu,21,0.162,0.389,8,6.62,7.613,0.212,high,0,district,January 2027,8108,high
+Kamrup,12,0.159,0.392,4,2.75,2.942,0.311,high,1,district,January 2027,8108,high
+Kottayam,25,0.158,0.362,7,5.12,6.294,0.026,high,1,district,January 2027,8108,high
+Ramanagara,10,0.158,0.324,3,3.782,3.782,0.148,high,1,district,January 2027,8108,high
+Karbi Anglong,19,0.158,0.372,5,4.02,4.377,0.357,high,1,district,January 2027,8108,high
+Kannur,32,0.157,0.39,9,6.465,6.279,0.08,high,1,district,January 2027,8108,raised
+Kurnool,22,0.157,0.396,7,4.252,5.412,1.137,high,1,district,January 2027,8108,high
+Narmadapuram,13,0.157,0.44,4,5.44,6.622,0.623,high,1,district,January 2027,8108,high
+Koppal,5,0.157,0.387,1,3.785,4.279,0.494,high,1,district,January 2027,8108,high
+Beed,43,0.156,0.53,12,4.9,8.094,2.217,high,1,district,January 2027,8108,high
+Anupgarh,13,0.155,0.316,3,9.82,9.604,-0.652,high,1,district,January 2027,8108,raised
+Jalgaon,49,0.155,0.423,14,5.05,6.803,1.378,high,1,district,January 2027,8108,high
+Palakkad,45,0.155,0.391,15,4.96,4.859,0.258,high,1,district,January 2027,8108,raised
+Sonipat,14,0.153,0.239,4,5.155,4.448,-0.488,high,1,district,January 2027,8108,high
+Banswara,31,0.153,0.365,12,4.29,5.157,0.634,high,1,district,January 2027,8108,raised
+Kumuram Bheem Asifabad,7,0.151,0.454,2,4.9,5.458,0.627,high,1,district,January 2027,8108,high
+Nagpur,126,0.151,0.381,34,4.5,5.014,0.554,high,1,district,January 2027,8108,raised
+Didwana-Kuchaman,8,0.15,0.296,2,24.372,22.45,-1.649,high,1,district,January 2027,8108,raised
+Washim,33,0.15,0.454,7,5.7,7.821,1.71,high,1,district,January 2027,8108,raised
+Kotputli-Behror,10,0.696,0.87,10,46.488,61.409,14.905,very high,0,district,March to May 2027,8109,very high
+Mansa,6,0.62,0.718,5,8.445,14.695,4.813,very high,1,district,March to May 2027,8109,very high
+Bathinda,19,0.58,0.791,17,12.83,17.189,4.21,very high,0,district,March to May 2027,8109,very high
+Jhunjhunu,7,0.524,0.902,4,50.615,64.569,13.133,very high,1,district,March to May 2027,8109,very high
+Sikar,28,0.489,0.784,20,44.3,47.9,4.538,very high,0,district,March to May 2027,8109,very high
+Ludhiana,9,0.453,0.697,7,12.5,12.969,2.458,very high,1,district,March to May 2027,8109,very high
+Faridkot,13,0.445,0.608,9,7.36,11.58,2.343,very high,0,district,March to May 2027,8109,very high
+Kurukshetra,8,0.444,0.711,6,30.905,41.558,11.661,very high,1,district,March to May 2027,8109,very high
+Patiala,11,0.44,0.652,7,28.3,34.158,4.608,very high,0,district,March to May 2027,8109,very high
+Kaithal,8,0.426,0.712,6,14.8,17.904,3.327,very high,1,district,March to May 2027,8109,very high
+Fatehgarh Sahib,7,0.406,0.612,5,17.13,22.334,2.428,very high,1,district,March to May 2027,8109,very high
+Karnal,14,0.334,0.562,8,21.665,28.147,3.747,very high,0,district,March to May 2027,8109,very high
+Khairthal-Tijara,8,0.331,0.781,5,23.98,37.156,13.95,very high,1,district,March to May 2027,8109,very high
+Jind,14,0.331,0.507,8,14.89,19.1,1.931,very high,0,district,March to May 2027,8109,very high
+Panipat,10,0.318,0.546,6,8.47,8.806,1.894,very high,0,district,March to May 2027,8109,very high
+Jalandhar,9,0.307,0.476,3,16.54,19.583,0.29,very high,1,district,March to May 2027,8109,very high
+Sirsa,24,0.302,0.514,12,10.32,12.29,0.551,very high,0,district,March to May 2027,8109,very high
+Charki Dadri,5,0.298,0.41,3,2.86,4.516,0.608,very high,1,district,March to May 2027,8109,very high
+Tarn Taran,7,0.295,0.545,3,17.79,19.685,2.347,very high,1,district,March to May 2027,8109,very high
+Kupwara,9,0.278,0.475,5,2.415,3.497,0.898,very high,1,district,March to May 2027,8109,very high
+Araria,5,0.274,0.531,4,3.95,4.271,0.321,very high,1,district,March to May 2027,8109,very high
+Nagaur,6,0.244,0.457,3,38.815,43.614,1.879,high,1,district,March to May 2027,8109,high
+Purnia,10,0.238,0.526,7,4.198,4.839,0.534,high,0,district,March to May 2027,8109,very high
+Fatehabad,5,0.226,0.409,2,3.86,4.549,0.466,high,1,district,March to May 2027,8109,high
+Kapurthala,5,0.225,0.443,2,20.23,23.712,0.823,high,1,district,March to May 2027,8109,high
+Meerut,5,0.221,0.476,3,9.47,11.286,3.272,high,1,district,March to May 2027,8109,high
+Bengaluru Urban,17,0.206,0.393,10,3.63,4.116,0.46,high,0,district,March to May 2027,8109,high
+Didwana-Kuchaman,8,0.201,0.326,2,26.635,22.961,-0.583,high,1,district,March to May 2027,8109,high
+Yadgir,17,0.2,0.403,6,4.51,5.207,0.59,high,0,district,March to May 2027,8109,high
+Dharashiv,23,0.195,0.429,13,8.1,8.56,1.008,high,0,district,March to May 2027,8109,high
+Sri Muktsar Sahib,9,0.195,0.479,3,2.675,3.621,0.394,high,1,district,March to May 2027,8109,high
+Hanumangarh,28,0.192,0.487,9,16.855,16.59,0.991,high,0,district,March to May 2027,8109,high
+Sonitpur,11,0.191,0.428,7,3.4,3.532,0.206,high,0,district,March to May 2027,8109,high
+Bharatpur,11,0.188,0.44,4,17.18,22.915,0.483,high,0,district,March to May 2027,8109,high
+Vijayapura,46,0.188,0.406,19,5.988,6.62,0.766,high,0,district,March to May 2027,8109,high
+Nandyal,16,0.183,0.359,8,4.875,5.72,0.484,high,0,district,March to May 2027,8109,high
+Hyderabad,14,0.181,0.423,6,7.37,10.146,1.272,high,0,district,March to May 2027,8109,high
+Karbi Anglong,18,0.179,0.341,6,4.462,5.547,0.396,high,0,district,March to May 2027,8109,high
+Saharsa,10,0.178,0.449,4,3.698,4.032,0.273,high,0,district,March to May 2027,8109,high
+Goalpara,10,0.178,0.376,3,3.372,3.655,0.432,high,0,district,March to May 2027,8109,high
+North Tripura,13,0.174,0.286,5,2.81,3.468,0.022,high,0,district,March to May 2027,8109,high
+Narmada,15,0.172,0.441,5,5.825,7.216,0.942,high,1,district,March to May 2027,8109,high
+Raichur,32,0.171,0.393,15,5.462,5.677,0.869,high,0,district,March to May 2027,8109,high
+Madhepura,16,0.17,0.502,3,4.045,4.735,0.563,high,0,district,March to May 2027,8109,high
+Dhemaji,10,0.169,0.403,4,2.28,2.351,0.128,high,0,district,March to May 2027,8109,high
+Barmer,28,0.165,0.434,7,29.538,31.065,0.882,high,1,district,March to May 2027,8109,high
+Jaisalmer,43,0.164,0.356,8,35.395,31.78,0.221,high,1,district,March to May 2027,8109,high
+Washim,30,0.164,0.378,11,8.045,9.41,0.67,high,0,district,March to May 2027,8109,high
+Sanchore,10,0.16,0.388,3,39.105,47.47,0.976,high,1,district,March to May 2027,8109,high
+Udupi,60,0.159,0.426,20,8.298,9.465,0.582,high,0,district,March to May 2027,8109,high
+Kurnool,22,0.158,0.365,7,5.7,6.684,0.85,high,1,district,March to May 2027,8109,high
+Chhatrapati Sambhajinagar,25,0.158,0.351,9,10.785,11.663,0.878,high,1,district,March to May 2027,8109,high
+Lakhimpur,12,0.158,0.385,3,2.94,2.886,0.135,high,1,district,March to May 2027,8109,raised
+Biswanath,6,0.156,0.413,1,2.61,2.78,0.17,high,1,district,March to May 2027,8109,raised
+Kannur,98,0.154,0.341,34,7.588,8.056,0.274,high,0,district,March to May 2027,8109,high
+Wayanad,72,0.154,0.339,29,6.77,7.748,0.429,high,0,district,March to May 2027,8109,high
+Reasi,7,0.151,0.325,2,3.97,4.294,0.24,high,1,district,March to May 2027,8109,high
+Kaithal,6,0.49,0.662,5,11.128,14.1,2.597,very high,1,district,August 2027,8110,very high
+Mansa,6,0.49,0.679,4,8.865,14.744,5.372,very high,1,district,August 2027,8110,very high
+Bathinda,18,0.439,0.703,13,13.46,18.637,4.583,very high,0,district,August 2027,8110,very high
+Ludhiana,9,0.418,0.587,7,12.815,13.983,2.768,very high,1,district,August 2027,8110,very high
+Patiala,10,0.402,0.572,6,28.62,32.887,4.453,very high,0,district,August 2027,8110,very high
+Faridkot,12,0.388,0.597,8,8.602,12.858,2.646,very high,0,district,August 2027,8110,very high
+Tarn Taran,7,0.379,0.507,4,20.63,20.311,2.208,very high,1,district,August 2027,8110,very high
+Kurukshetra,6,0.367,0.523,4,29.548,44.432,12.619,very high,1,district,August 2027,8110,very high
+Charki Dadri,5,0.344,0.426,3,2.51,4.101,0.255,very high,1,district,August 2027,8110,very high
+Fatehgarh Sahib,7,0.305,0.521,4,18.605,23.499,1.762,very high,1,district,August 2027,8110,very high
+Jaipur,5,0.301,0.491,3,23.025,35.952,12.927,very high,1,district,August 2027,8110,high
+Jind,11,0.298,0.41,6,12.13,19.371,0.543,very high,0,district,August 2027,8110,very high
+Panipat,8,0.292,0.56,4,4.797,6.842,2.134,very high,1,district,August 2027,8110,very high
+Karnal,8,0.283,0.428,3,19.782,25.801,2.726,very high,1,district,August 2027,8110,high
+Sirsa,22,0.274,0.46,9,9.835,11.59,0.78,very high,1,district,August 2027,8110,very high
+Kupwara,8,0.272,0.399,4,3.91,4.281,0.412,very high,1,district,August 2027,8110,high
+Purnia,16,0.267,0.463,11,2.76,3.026,0.33,very high,1,district,August 2027,8110,high
+Kapurthala,5,0.229,0.402,1,20.43,24.791,0.95,high,1,district,August 2027,8110,high
+Araria,6,0.212,0.495,4,1.848,2.214,0.296,high,1,district,August 2027,8110,high
+Jalandhar,9,0.211,0.437,3,16.85,19.935,1.621,high,1,district,August 2027,8110,high
+Barmer,20,0.195,0.336,6,19.538,21.613,0.236,high,0,district,August 2027,8110,high
+West Garo Hills,11,0.193,0.351,5,2.46,2.521,0.133,high,0,district,August 2027,8110,high
+Goalpara,10,0.174,0.364,4,1.885,1.901,0.019,high,0,district,August 2027,8110,high
+Jaipur (Gramin),6,0.17,0.241,1,9.44,5.288,-1.066,high,1,district,August 2027,8110,raised
+Dhemaji,8,0.169,0.324,2,0.72,0.702,0.079,high,1,district,August 2027,8110,raised
+Raichur,35,0.165,0.301,11,5.8,4.698,0.129,high,0,district,August 2027,8110,high
+Dadra And Nagar Haveli,11,0.162,0.339,3,1.78,1.923,0.002,high,1,district,August 2027,8110,high
+Chhatrapati Sambhajinagar,30,0.162,0.32,10,6.345,6.214,0.405,high,0,district,August 2027,8110,raised
+Thiruvarur,5,0.154,0.257,1,2.645,2.524,-0.156,high,1,district,August 2027,8110,raised
+Bengaluru Urban,16,0.154,0.316,6,3.235,3.073,0.087,high,1,district,August 2027,8110,raised
+Madhepura,16,0.151,0.42,5,2.343,2.8,0.416,high,1,district,August 2027,8110,high
+Jhunjhunu,7,0.57,0.847,7,52.12,65.966,13.12,very high,1,district,November 2027,8111,very high
+Kotputli-Behror,12,0.548,0.746,12,49.23,60.814,12.634,very high,0,district,November 2027,8111,very high
+Bathinda,19,0.477,0.717,14,12.94,17.498,4.728,very high,0,district,November 2027,8111,very high
+Kaithal,10,0.464,0.707,9,15.665,18.008,2.295,very high,0,district,November 2027,8111,very high
+Mansa,6,0.461,0.663,4,8.82,14.285,5.395,very high,1,district,November 2027,8111,very high
+Sikar,28,0.459,0.731,19,45.07,48.621,5.577,very high,0,district,November 2027,8111,very high
+Khairthal-Tijara,8,0.436,0.706,6,25.502,37.752,13.547,very high,1,district,November 2027,8111,very high
+Kurukshetra,8,0.423,0.625,6,32.272,41.458,9.698,very high,1,district,November 2027,8111,very high
+Faridkot,12,0.403,0.593,8,8.555,11.866,2.252,very high,0,district,November 2027,8111,very high
+Patiala,11,0.384,0.618,7,30.14,34.109,5.071,very high,0,district,November 2027,8111,very high
+Ludhiana,8,0.339,0.579,5,13.435,13.893,2.45,very high,1,district,November 2027,8111,very high
+Fatehgarh Sahib,7,0.338,0.549,4,19.65,22.784,2.245,very high,1,district,November 2027,8111,very high
+Karnal,16,0.334,0.52,11,23.632,29.063,2.27,very high,0,district,November 2027,8111,very high
+Jind,15,0.319,0.508,8,18.4,20.955,2.729,very high,0,district,November 2027,8111,very high
+Hanumangarh,29,0.316,0.47,14,15.88,16.045,1.074,very high,0,district,November 2027,8111,very high
+Sirsa,24,0.292,0.473,13,10.53,11.63,0.431,very high,0,district,November 2027,8111,very high
+Tarn Taran,7,0.265,0.467,4,18.5,19.782,1.592,very high,1,district,November 2027,8111,high
+Kupwara,8,0.231,0.371,4,3.615,3.699,0.084,high,1,district,November 2027,8111,high
+Purnia,16,0.228,0.441,10,3.228,3.578,0.461,high,0,district,November 2027,8111,high
+Bikaner,31,0.209,0.366,10,28.58,26.384,0.066,high,0,district,November 2027,8111,high
+Nagaur,6,0.197,0.416,2,38.465,41.63,0.043,high,1,district,November 2027,8111,high
+Didwana-Kuchaman,9,0.197,0.327,3,24.82,27.432,-0.372,high,1,district,November 2027,8111,high
+Araria,7,0.194,0.478,4,2.73,3.178,0.448,high,1,district,November 2027,8111,high
+Muzaffarnagar,8,0.184,0.422,4,9.665,11.808,0.11,high,1,district,November 2027,8111,high
+Fatehabad,5,0.183,0.404,1,3.195,4.175,0.221,high,1,district,November 2027,8111,high
+Ri Bhoi,6,0.176,0.37,2,2.505,2.46,0.217,high,1,district,November 2027,8111,high
+Kishanganj,6,0.175,0.424,3,2.787,3.104,0.402,high,1,district,November 2027,8111,high
+Panipat,11,0.172,0.476,3,11.155,9.295,1.123,high,1,district,November 2027,8111,high
+Meerut,5,0.171,0.41,2,9.12,10.453,2.231,high,1,district,November 2027,8111,high
+Chirang,5,0.17,0.366,2,2.895,2.953,0.129,high,1,district,November 2027,8111,high
+Amroha,5,0.169,0.319,1,13.81,13.312,0.192,high,1,district,November 2027,8111,high
+Hailakandi,5,0.167,0.337,3,1.79,1.972,0.057,high,1,district,November 2027,8111,high
+Raichur,38,0.165,0.344,12,3.05,2.858,-0.009,high,0,district,November 2027,8111,high
+Sri Muktsar Sahib,9,0.164,0.41,2,2.37,2.727,0.242,high,1,district,November 2027,8111,high
+Dimapur,11,0.163,0.315,5,4.93,5.661,0.194,high,0,district,November 2027,8111,high
+Koppal,15,0.161,0.269,4,4.215,3.284,-0.566,high,1,district,November 2027,8111,high
+Kokrajhar,6,0.16,0.327,3,2.94,2.98,0.01,high,1,district,November 2027,8111,high
+Katihar,14,0.155,0.44,4,3.315,3.81,0.515,high,1,district,November 2027,8111,high
+Bharatpur,12,0.15,0.347,3,12.192,14.151,1.958,high,1,district,November 2027,8111,high
+Churu (Indus (Up to border)),85,0.242,0.456,28,33.58,34.769,0.273,high,0,subbasin,January 2027,8108,high
+Chautang and others (Indus (Up to border)),100,0.209,0.369,35,11.538,10.332,0.058,high,0,subbasin,January 2027,8108,high
+Bhima Lower (Krishna),74,0.206,0.453,34,5.482,6.697,1.044,high,0,subbasin,January 2027,8108,high
+Ghaghar and others (Indus (Up to border)),137,0.188,0.407,37,15.33,15.347,0.234,high,0,subbasin,January 2027,8108,high
+Sutlaj Lower (Indus (Up to border)),33,0.186,0.365,9,14.125,14.587,-0.239,high,0,subbasin,January 2027,8108,high
+Netravati and others (West flowing rivers South of Tapi),93,0.164,0.41,33,7.29,7.481,0.224,high,0,subbasin,January 2027,8108,raised
+Brahmaputra Upper (Brahmaputra),88,0.154,0.365,29,3.65,3.666,0.168,high,0,subbasin,January 2027,8108,high
+Sutlaj Lower (Indus (Up to border)),165,0.289,0.463,69,10.8,11.61,0.391,very high,0,subbasin,March to May 2027,8109,very high
+Churu (Indus (Up to border)),85,0.248,0.475,31,33.845,35.271,0.465,high,0,subbasin,March to May 2027,8109,high
+Ghaghar and others (Indus (Up to border)),174,0.222,0.449,58,15.31,15.952,0.36,high,0,subbasin,March to May 2027,8109,high
+Jhelum (Indus (Up to border)),16,0.22,0.442,6,2.332,3.163,0.793,high,0,subbasin,March to May 2027,8109,high
+Chautang and others (Indus (Up to border)),104,0.218,0.393,34,12.542,10.915,0.06,high,0,subbasin,March to May 2027,8109,high
+Sutlaj Lower (Indus (Up to border)),139,0.267,0.444,55,9.625,11.31,0.395,very high,0,subbasin,August 2027,8110,high
+Ghaghar and others (Indus (Up to border)),86,0.228,0.395,28,10.155,10.607,0.353,high,0,subbasin,August 2027,8110,high
+Jhelum (Indus (Up to border)),17,0.22,0.375,7,3.31,3.295,0.273,high,0,subbasin,August 2027,8110,high
+Chautang and others (Indus (Up to border)),74,0.179,0.311,22,7.935,6.669,-0.174,high,0,subbasin,August 2027,8110,high
+Sutlaj Lower (Indus (Up to border)),167,0.252,0.427,63,10.62,10.919,0.234,very high,1,subbasin,November 2027,8111,high
+Churu (Indus (Up to border)),91,0.243,0.421,31,33.11,34.419,0.093,high,0,subbasin,November 2027,8111,high
+Ghaghar and others (Indus (Up to border)),179,0.236,0.424,64,15.1,16.045,0.418,high,0,subbasin,November 2027,8111,high
+Chautang and others (Indus (Up to border)),107,0.215,0.409,37,11.77,11.32,0.428,high,0,subbasin,November 2027,8111,high
+Jhelum (Indus (Up to border)),17,0.183,0.36,7,3.51,3.627,0.085,high,0,subbasin,November 2027,8111,high
